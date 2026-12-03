@@ -1,0 +1,28 @@
+# Dependencies (recreated by npm install)
+node_modules/
+
+# Vite build output
+dist/
+dist-ssr/
+
+# Playwright output (recreated every time you run the tests)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files (can contain secrets)
+.env
+.env.*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
