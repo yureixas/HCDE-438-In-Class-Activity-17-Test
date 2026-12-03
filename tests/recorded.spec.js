@@ -14,7 +14,7 @@ import { test, expect } from '@playwright/test';
 // RECORDING A: Check off "Finish the React lab" and check that the counter says "1 task left".
 // Paste your recording here.
 test('Checking off "Finish the React lab" and check counter says "1 task left"', async ({ page }) => {
-  await page.goto('http://localhost:5173/');
+  await page.goto('/');
   await page.getByRole('checkbox', { name: 'Finish the React lab' }).check();
   await expect(page.getByRole('paragraph')).toContainText('1 task left');
 });
@@ -22,7 +22,7 @@ test('Checking off "Finish the React lab" and check counter says "1 task left"',
 // RECORDING B: Delete both starting tasks and check that "Nothing to do. Nice work." appears.
 // Paste your recording here.
 test('Delete both tasks and check that "Nothing to do. Nice work." appears.', async ({ page }) => {
-  await page.goto('http://localhost:5173/');
+  await page.goto('/');
   await page.getByRole('button', { name: 'Delete Read the Playwright' }).click();
   await page.getByRole('button', { name: 'Delete Finish the React lab' }).click();
   await expect(page.getByText('Nothing to do. Nice work.')).toBeVisible();
@@ -32,7 +32,7 @@ test('Delete both tasks and check that "Nothing to do. Nice work." appears.', as
 // RECORDING C: Add a task, check it off, click the "Done" filter, and check that your task is visible.
 // Paste your recording here.
 test('Add a task "Finish In-class assignment", check it off, click the "Done" filter, and check that the task is visible', async ({ page }) => {
-  await page.goto('http://localhost:5173/');
+  await page.goto('/');
   await page.getByRole('textbox', { name: 'New task' }).click();
   await page.getByRole('textbox', { name: 'New task' }).fill('Finish In-class assignment');
   await page.getByRole('button', { name: 'Add' }).click();
