@@ -43,7 +43,7 @@ export default function App() {
 
   return (
     <main className="app">
-      <h1>Class To-Do List</h1>
+      <h1>My To-Do List</h1>
 
       <form onSubmit={handleSubmit} className="add-form">
         <label htmlFor="new-task">New task</label>
