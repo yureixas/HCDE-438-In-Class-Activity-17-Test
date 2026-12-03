@@ -427,7 +427,7 @@ git init
 git add .
 git commit -m "To-do app with Playwright tests"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
+git remote add origin https://github.com/yureixas/HCDE-438-In-Class-Activity-17-Test.git
 git push -u origin main
 ```
 
