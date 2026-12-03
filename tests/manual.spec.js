@@ -18,7 +18,7 @@ import { test, expect } from '@playwright/test';
 test('shows the page heading and starting tasks', async ({ page }) => {
   await page.goto('/');
 
-  await expect(page.getByRole('heading', { name: 'Class To-Do List' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'My To-Do List' })).toBeVisible();
   await expect(page.getByRole('listitem')).toHaveCount(2);
   await expect(page.getByText('2 tasks left')).toBeVisible();
 });
